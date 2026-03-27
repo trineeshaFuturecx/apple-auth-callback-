@@ -1,1 +1,1 @@
-# apple-auth-callback-
+# apple-auth-callback
